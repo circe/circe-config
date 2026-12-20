@@ -27,7 +27,7 @@ ThisBuild / tlMimaPreviousVersions ++= Set(
 val Versions = new {
   val circe = "0.14.17"
   val config = "1.4.10"
-  val munit = "1.3.6"
+  val munit = "1.3.7"
   val disciplineMunit = "2.0.0"
   val munitCatsEffect = "2.2.1"
 }
