@@ -126,4 +126,4 @@ limitations under the License.
  [CI]: https://github.com/circe/circe-config/actions
  [CI Status]: https://img.shields.io/github/actions/workflow/status/circe/circe-config/ci.yml?branch=master
  [Latest Version Badge]: https://img.shields.io/maven-central/v/io.circe/circe-config_2.12.svg
- [Latest Version]: https://maven-badges.herokuapp.com/maven-central/io.circe/circe-config_2.12
+ [Latest Version]: https://central.sonatype.com/artifact/io.circe/circe-config_2.12
